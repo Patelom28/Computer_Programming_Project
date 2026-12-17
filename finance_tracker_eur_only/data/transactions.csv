@@ -1,0 +1,4 @@
+date,description,amount,kind,category
+2026-12-17,salary,1500.00,income,salary
+2026-12-17,Rent,300.00,expense,rent
+2026-12-17,Transport,50.00,expense,transport
